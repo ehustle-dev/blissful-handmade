@@ -1,0 +1,26 @@
+{
+  "name": "Blissful Handmade",
+  "short_name": "Blissful Handmade",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#9CC1D6",
+  "theme_color": "#2C1810",
+  "icons": [
+    {
+      "src": "./images/logos/favicon-32.png",
+      "sizes": "32x32",
+      "type": "image/png"
+    },
+    {
+      "src": "./images/logos/apple-touch-180.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "./images/logos/badge-transparent-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
