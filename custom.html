@@ -23,10 +23,10 @@
   <link rel="icon" type="image/png" sizes="32x32" href="./images/logos/favicon-32.png">
   <link rel="apple-touch-icon" href="./images/logos/apple-touch-180.png">
   <link rel="manifest" href="./site.webmanifest">
-  <meta name="theme-color" content="#F6D77A">
+  <meta name="theme-color" content="#FFF8EC">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Kaushan+Script&family=Lora:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Kaushan+Script&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/src/styles.css">
   <script type="application/ld+json">
   {
@@ -78,14 +78,15 @@
           <p class="lede">Tell me the name or the few words you'd like, and I'll let you know what I can do.</p>
           <div class="hero-actions">
             <a class="btn btn-primary" href="#try">Personalise a bauble</a>
+            <a class="btn btn-secondary" href="tel:+61483180019">Call 0483 180 019</a>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="band band-pale" id="try">
+    <section class="band band-cream" id="try">
       <div class="wrap try-layout">
-        <div class="try-copy">
+        <div class="try-copy reveal">
           <h2>Try a name.</h2>
           <p>Type a name or a few words and see how it sits on a bauble.</p>
           <div class="field">
@@ -96,8 +97,8 @@
           </div>
           <a class="btn btn-primary" href="#enquire" id="use-wording">Use this wording</a>
         </div>
-        <div class="try-stage">
-          <div class="box">
+        <div class="try-stage reveal">
+          <div class="try-preview">
             <div class="bauble-wrap">
               <div class="bauble-loop" aria-hidden="true"></div>
               <div class="bauble-cap" aria-hidden="true"></div>
@@ -113,13 +114,13 @@
 
     <section class="band band-white">
       <div class="wrap">
-        <h2>What I can personalise.</h2>
-        <div class="split split-follow">
-          <div>
+        <h2 class="reveal">What I can personalise.</h2>
+        <div class="personalise-grid reveal">
+          <div class="personalise-panel">
             <h3>Christmas baubles.</h3>
             <p>A name, or a short phrase like My First Christmas, lettered on a clear bauble and finished with a ribbon and a bow. Send me the spelling exactly as you want it.</p>
           </div>
-          <div>
+          <div class="personalise-panel">
             <h3>Something else.</h3>
             <p>Earrings or hair clips in a favourite colour, or a gift idea of your own? Ask me. If it's something I can make, I'll tell you, and if it isn't, I'll tell you that too.</p>
           </div>
@@ -127,24 +128,36 @@
       </div>
     </section>
 
-    <section class="band band-sky">
+    <section class="band band-soft">
       <div class="wrap">
-        <div class="order-head">
+        <div class="order-head reveal">
           <h2>How an order works.</h2>
         </div>
-        <ol class="order-steps">
-          <li>You tell me what you have in mind, or the piece you've spotted.</li>
-          <li>I let you know if I can make it, what it costs and when it'll be ready.</li>
-          <li>You say yes, and I get making.</li>
-          <li>We sort out together how it gets to you.</li>
-        </ol>
+        <div class="order-path reveal">
+          <div class="order-step">
+            <div class="step-mark" aria-hidden="true"></div>
+            <p>You tell me what you have in mind, or the piece you've spotted.</p>
+          </div>
+          <div class="order-step">
+            <div class="step-mark" aria-hidden="true"></div>
+            <p>I let you know if I can make it, what it costs and when it'll be ready.</p>
+          </div>
+          <div class="order-step">
+            <div class="step-mark" aria-hidden="true"></div>
+            <p>You say yes, and I get making.</p>
+          </div>
+          <div class="order-step">
+            <div class="step-mark" aria-hidden="true"></div>
+            <p>We sort out together how it gets to you.</p>
+          </div>
+        </div>
       </div>
     </section>
 
-    <section class="band band-pale" id="enquire">
+    <section class="band band-cream" id="enquire">
       <div class="wrap">
-        <div class="box box--form">
-          <form class="enquire-form" novalidate onsubmit="return false">
+        <div class="form-shell reveal">
+          <form class="enquire-form" name="contact" novalidate>
             <h2>Tell me what you'd like.</h2>
             <div class="hp" aria-hidden="true">
               <label for="honeypot">Leave this empty</label>
@@ -192,7 +205,7 @@
             </div>
             <div class="form-actions">
               <button class="btn btn-primary" type="submit">Send my enquiry</button>
-              <p class="rather">Rather email? <a href="mailto:sazza52@outlook.com">sazza52@outlook.com</a></p>
+              <p class="rather">Rather email? <a href="mailto:sazza52@outlook.com?subject=Enquiry%20from%20the%20Blissful%20Handmade%20website">sazza52@outlook.com</a></p>
             </div>
             <div class="form-success" role="status">
               <p>Thanks, I'll get back to you soon.</p>
@@ -205,11 +218,12 @@
       </div>
     </section>
 
-    <section class="band band-deep close">
-      <div class="wrap close-inner">
+    <section class="band band-white close">
+      <div class="wrap close-inner reveal">
         <h2>Rather talk it through?</h2>
+        <a class="close-phone" href="tel:+61483180019">0483 180 019</a>
         <p><a href="mailto:sazza52@outlook.com">sazza52@outlook.com</a></p>
-        <p class="deep-help">Messages welcome any time, I'll get back to you as soon as I can.</p>
+        <p>Messages welcome any time, I'll get back to you as soon as I can.</p>
       </div>
     </section>
   </main>

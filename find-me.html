@@ -23,10 +23,10 @@
   <link rel="icon" type="image/png" sizes="32x32" href="./images/logos/favicon-32.png">
   <link rel="apple-touch-icon" href="./images/logos/apple-touch-180.png">
   <link rel="manifest" href="./site.webmanifest">
-  <meta name="theme-color" content="#FFFFFF">
+  <meta name="theme-color" content="#FFF8EC">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Kaushan+Script&family=Lora:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Kaushan+Script&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/src/styles.css">
   <script type="application/ld+json">
   {
@@ -69,14 +69,14 @@
   <main id="content">
     <section class="hero hero-photo">
       <picture class="hero-bg">
-        <source srcset="./images/photos/clip-gingerbread-people.webp" type="image/webp">
-        <img src="./images/photos/clip-gingerbread-people.jpg" alt="Handmade hair clips with gingerbread people on navy ribbon." width="1200" height="1200" fetchpriority="high">
+        <source srcset="./images/photos/stand-top.webp" type="image/webp">
+        <img src="./images/photos/stand-top.jpg" alt="Rows of handmade earrings on a clear stand, each pair on a coloured card in its own little box." width="1200" height="1500" fetchpriority="high">
       </picture>
       <div class="wrap">
         <div class="hero-copy">
           <h1>Where to find me.</h1>
           <p class="lede">I'm based in Benalla, and whenever I've got a table booked, the date goes up right here.</p>
-          <div data-next-filled hidden>
+          <div class="next-card" data-next-filled hidden>
             <p class="next-kicker">Next on the table</p>
             <p class="next-name" data-next-name></p>
             <p data-next-place></p>
@@ -84,45 +84,45 @@
           </div>
           <p data-next-empty>Nothing booked just yet. Message me and we'll sort something out.</p>
           <div class="hero-actions">
-            <a class="btn btn-primary" href="./contact.html">Enquire</a>
+            <a class="btn btn-primary" href="tel:+61483180019">Call 0483 180 019</a>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="band band-sky" id="dates" data-dates hidden>
+    <section class="band band-cream" id="dates" data-dates hidden>
       <div class="wrap">
         <h2>Coming up.</h2>
         <ul class="date-list" data-date-list></ul>
       </div>
     </section>
 
-    <section class="band band-pale">
+    <section class="band band-white">
       <div class="wrap split">
-        <div class="split-copy">
+        <div class="split-copy reveal">
           <h2>Based in Benalla.</h2>
           <p>Based in Benalla, in North East Victoria. Message me and we'll work out the easiest way to get your piece to you.</p>
         </div>
-        <div class="place-mark">
+        <div class="place-panel reveal">
           <p class="place-town">Benalla</p>
-          <div class="shelf-line" aria-hidden="true"></div>
           <p>North East Victoria</p>
         </div>
       </div>
     </section>
 
-    <section class="band band-deep" data-follow hidden>
-      <div class="wrap">
+    <section class="band band-soft" data-follow hidden>
+      <div class="wrap close-inner">
         <h2>Follow along.</h2>
         <p>New pieces and where I'll be next, as they happen.</p>
-        <div class="follow-actions" data-follow-links></div>
+        <div class="close-actions" data-follow-links></div>
       </div>
     </section>
 
-    <section class="band band-white close">
-      <div class="wrap close-inner">
+    <section class="band band-cream close">
+      <div class="wrap close-inner reveal">
         <h2>Want something in the meantime?</h2>
         <p>Send me a message about any piece, and I'll get back to you.</p>
+        <a class="close-phone" href="tel:+61483180019">0483 180 019</a>
         <div class="close-actions">
           <a class="btn btn-primary" href="./contact.html">Enquire</a>
         </div>

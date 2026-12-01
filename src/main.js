@@ -318,3 +318,24 @@ window.blissEnquiry = {
     if (button) button.textContent = "Send my enquiry";
   },
 };
+
+const revealNodes = document.querySelectorAll(".reveal");
+if (revealNodes.length) {
+  const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (reduce || !("IntersectionObserver" in window)) {
+    revealNodes.forEach((node) => node.classList.add("is-in"));
+  } else {
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("is-in");
+            observer.unobserve(entry.target);
+          }
+        });
+      },
+      { rootMargin: "0px 0px -8% 0px", threshold: 0.12 }
+    );
+    revealNodes.forEach((node) => observer.observe(node));
+  }
+}

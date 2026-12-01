@@ -23,10 +23,10 @@
   <link rel="icon" type="image/png" sizes="32x32" href="./images/logos/favicon-32.png">
   <link rel="apple-touch-icon" href="./images/logos/apple-touch-180.png">
   <link rel="manifest" href="./site.webmanifest">
-  <meta name="theme-color" content="#D5E1EA">
+  <meta name="theme-color" content="#FFF8EC">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Kaushan+Script&family=Lora:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Kaushan+Script&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/src/styles.css">
   <script type="application/ld+json">
   {
@@ -69,23 +69,26 @@
   <main id="content">
     <section class="hero hero-photo">
       <picture class="hero-bg">
-        <source srcset="./images/photos/clip-blue-yellow-flowers.webp" type="image/webp">
-        <img src="./images/photos/clip-blue-yellow-flowers.jpg" alt="Handmade hair clips with blue and yellow flowers." width="1200" height="1200" fetchpriority="high">
+        <source srcset="./images/photos/clip-sunflower.webp" type="image/webp">
+        <img src="./images/photos/clip-sunflower.jpg" alt="Handmade hair clips with sunflowers on teal ribbon." width="1200" height="1200" fetchpriority="high">
       </picture>
       <div class="wrap">
         <div class="hero-copy">
           <h1>Say hello.</h1>
           <p class="lede">Ask about a piece, a name on a bauble or anything else, and I'll get back to you.</p>
-          <p><a href="mailto:sazza52@outlook.com">sazza52@outlook.com</a></p>
-          <p>Messages welcome any time, I'll get back to you as soon as I can.</p>
+          <div class="hero-contact">
+            <a class="phone-line" href="tel:+61483180019">0483 180 019</a>
+            <a href="mailto:sazza52@outlook.com">sazza52@outlook.com</a>
+            <p>Messages welcome any time, I'll get back to you as soon as I can.</p>
+          </div>
         </div>
       </div>
     </section>
 
-    <section class="band band-white">
+    <section class="band band-cream">
       <div class="wrap">
-        <div class="box box--form">
-          <form class="enquire-form" novalidate onsubmit="return false">
+        <div class="form-shell reveal">
+          <form class="enquire-form" name="contact" novalidate>
             <h2>Send me a message.</h2>
             <div class="hp" aria-hidden="true">
               <label for="honeypot">Leave this empty</label>
@@ -133,7 +136,7 @@
             </div>
             <div class="form-actions">
               <button class="btn btn-primary" type="submit">Send my enquiry</button>
-              <p class="rather">Rather email? <a href="mailto:sazza52@outlook.com">sazza52@outlook.com</a></p>
+              <p class="rather">Rather email? <a href="mailto:sazza52@outlook.com?subject=Enquiry%20from%20the%20Blissful%20Handmade%20website">sazza52@outlook.com</a></p>
             </div>
             <div class="form-success" role="status">
               <p>Thanks, I'll get back to you soon.</p>

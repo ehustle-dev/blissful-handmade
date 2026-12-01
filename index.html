@@ -23,10 +23,10 @@
   <link rel="icon" type="image/png" sizes="32x32" href="./images/logos/favicon-32.png">
   <link rel="apple-touch-icon" href="./images/logos/apple-touch-180.png">
   <link rel="manifest" href="./site.webmanifest">
-  <meta name="theme-color" content="#9CC1D6">
+  <meta name="theme-color" content="#FFF8EC">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Kaushan+Script&family=Lora:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Kaushan+Script&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/src/styles.css">
   <script type="application/ld+json">
   {
@@ -87,102 +87,117 @@
       </div>
     </section>
 
-    <section class="band band-pale stand">
+    <section class="band band-cream">
       <div class="wrap">
-        <div class="stand-intro">
+        <div class="intro reveal">
           <h2>One pair to a box.</h2>
           <p>This is how my stand looks in real life: every pair of earrings in its own little clear box, the hair clips along the front, and a bauble or two waiting for a name.</p>
         </div>
-        <div class="tier">
-          <div class="tier-label">
-            <h3>Earrings</h3>
-            <a href="./collection.html#earrings">See the earrings</a>
-          </div>
-          <div class="tier-boxes">
-            <div class="box">
+        <div class="collection-grid reveal">
+          <a class="collection-card collection-card--sky" href="./collection.html#earrings">
+            <div class="card-media">
               <picture>
                 <source srcset="./images/photos/ear-crescent-moon.webp" type="image/webp">
                 <img src="./images/photos/ear-crescent-moon.jpg" alt="Handmade crescent moon earrings in a clear box." width="940" height="940" loading="lazy">
               </picture>
             </div>
-            <div class="box">
+            <div class="card-body">
+              <h3>Earrings</h3>
+              <span>See the earrings</span>
+            </div>
+          </a>
+          <a class="collection-card collection-card--butter" href="./collection.html#clips">
+            <div class="card-media">
               <picture>
-                <source srcset="./images/photos/ear-cowboy-boots.webp" type="image/webp">
-                <img src="./images/photos/ear-cowboy-boots.jpg" alt="Handmade cowboy boot earrings in a clear box." width="920" height="920" loading="lazy">
+                <source srcset="./images/photos/clip-sunflower.webp" type="image/webp">
+                <img src="./images/photos/clip-sunflower.jpg" alt="Handmade hair clips with sunflowers on teal ribbon." width="1200" height="1200" loading="lazy">
               </picture>
             </div>
-            <div class="box">
-              <picture>
-                <source srcset="./images/photos/ear-pink-sparkly-hearts.webp" type="image/webp">
-                <img src="./images/photos/ear-pink-sparkly-hearts.jpg" alt="Handmade pink sparkly heart earrings in a clear box." width="940" height="940" loading="lazy">
-              </picture>
+            <div class="card-body">
+              <h3>Hair clips</h3>
+              <span>See the hair clips</span>
             </div>
-            <div class="shelf-line" aria-hidden="true"></div>
-          </div>
-        </div>
-        <div class="tier">
-          <div class="tier-label">
-            <h3>Hair clips</h3>
-            <a href="./collection.html#clips">See the hair clips</a>
-          </div>
-          <div class="tier-boxes">
-            <div class="box">
-              <picture>
-                <source srcset="./images/photos/clip-gingerbread-people.webp" type="image/webp">
-                <img src="./images/photos/clip-gingerbread-people.jpg" alt="Handmade hair clips with gingerbread people on navy ribbon." width="1200" height="1200" loading="lazy">
-              </picture>
-            </div>
-            <div class="box">
-              <picture>
-                <source srcset="./images/photos/clip-candy-stripes.webp" type="image/webp">
-                <img src="./images/photos/clip-candy-stripes.jpg" alt="Handmade hair clips with green and white candy stripes." width="1200" height="1200" loading="lazy">
-              </picture>
-            </div>
-            <div class="box">
-              <picture>
-                <source srcset="./images/photos/clip-pink-sparkle-flowers.webp" type="image/webp">
-                <img src="./images/photos/clip-pink-sparkle-flowers.jpg" alt="Handmade hair clips with pink sparkle flowers." width="1200" height="1200" loading="lazy">
-              </picture>
-            </div>
-            <div class="shelf-line" aria-hidden="true"></div>
-          </div>
-        </div>
-        <div class="tier tier--bauble">
-          <div class="tier-label">
-            <h3>Personalised baubles</h3>
-            <a href="./collection.html#baubles">See the baubles</a>
-          </div>
-          <div class="tier-boxes">
-            <div class="box box--portrait">
+          </a>
+          <a class="collection-card collection-card--blush" href="./collection.html#baubles">
+            <div class="card-media">
               <picture>
                 <source srcset="./images/photos/bauble-first-christmas.webp" type="image/webp">
                 <img src="./images/photos/bauble-first-christmas.jpg" alt="A clear Christmas bauble lettered My First Christmas with snowflakes, filled with red glitter and tied with a red ribbon and a navy and white striped bow." width="1280" height="1600" loading="lazy">
               </picture>
             </div>
-            <div class="shelf-line" aria-hidden="true"></div>
-          </div>
+            <div class="card-body">
+              <h3>Personalised baubles</h3>
+              <span>See the baubles</span>
+            </div>
+          </a>
         </div>
       </div>
     </section>
 
-    <section class="band band-white price-line">
+    <section class="band band-white">
       <div class="wrap">
-        <p>Small things, made to wear and to give.</p>
-        <a href="./collection.html">See the collection</a>
+        <div class="feed-strip reveal" aria-label="Handmade pieces from the stand">
+          <figure class="feed-item">
+            <picture>
+              <source srcset="./images/photos/ear-cowboy-boots.webp" type="image/webp">
+              <img src="./images/photos/ear-cowboy-boots.jpg" alt="Handmade cowboy boot earrings in a clear box." width="920" height="920" loading="lazy">
+            </picture>
+          </figure>
+          <figure class="feed-item">
+            <picture>
+              <source srcset="./images/photos/ear-pink-sparkly-hearts.webp" type="image/webp">
+              <img src="./images/photos/ear-pink-sparkly-hearts.jpg" alt="Handmade pink sparkly heart earrings in a clear box." width="940" height="940" loading="lazy">
+            </picture>
+          </figure>
+          <figure class="feed-item">
+            <picture>
+              <source srcset="./images/photos/clip-gingerbread-people.webp" type="image/webp">
+              <img src="./images/photos/clip-gingerbread-people.jpg" alt="Handmade hair clips with gingerbread people on navy ribbon." width="1200" height="1200" loading="lazy">
+            </picture>
+          </figure>
+          <figure class="feed-item">
+            <picture>
+              <source srcset="./images/photos/clip-candy-stripes.webp" type="image/webp">
+              <img src="./images/photos/clip-candy-stripes.jpg" alt="Handmade hair clips with green and white candy stripes." width="1200" height="1200" loading="lazy">
+            </picture>
+          </figure>
+          <figure class="feed-item">
+            <picture>
+              <source srcset="./images/photos/clip-pink-sparkle-flowers.webp" type="image/webp">
+              <img src="./images/photos/clip-pink-sparkle-flowers.jpg" alt="Handmade hair clips with pink sparkle flowers." width="1200" height="1200" loading="lazy">
+            </picture>
+          </figure>
+          <figure class="feed-item">
+            <picture>
+              <source srcset="./images/photos/ear-bows.webp" type="image/webp">
+              <img src="./images/photos/ear-bows.jpg" alt="Handmade bow earrings in a clear box." width="860" height="860" loading="lazy">
+            </picture>
+          </figure>
+        </div>
       </div>
     </section>
 
-    <section class="band band-deep">
+    <section class="band band-cream">
+      <div class="wrap">
+        <div class="quiet-line reveal">
+          <p>Small things, made to wear and to give.</p>
+          <a href="./collection.html">See the collection</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="band band-white">
       <div class="wrap split">
-        <div class="split-media">
-          <div class="box box--portrait">
+        <div class="split-media reveal">
+          <div class="media-blob" aria-hidden="true"></div>
+          <figure class="shot shot--portrait">
             <picture>
               <source srcset="./images/photos/bauble-first-christmas.webp" type="image/webp">
               <img src="./images/photos/bauble-first-christmas.jpg" alt="A clear Christmas bauble lettered My First Christmas with snowflakes, filled with red glitter and tied with a red ribbon and a navy and white striped bow." width="1280" height="1600" loading="lazy">
             </picture>
-          </div>
+          </figure>
         </div>
-        <div class="split-copy deep-copy">
+        <div class="split-copy reveal">
           <h2>Your name on it.</h2>
           <p>I letter clear Christmas baubles with a name or a few short words, finished with a ribbon and a bow. This one says My First Christmas. Yours can say whatever fits on the bauble.</p>
           <a class="btn btn-primary" href="./custom.html#try">Personalise a bauble</a>
@@ -190,23 +205,27 @@
       </div>
     </section>
 
-    <section class="band band-sky">
+    <section class="band band-soft">
       <div class="wrap split">
-        <div class="split-copy">
+        <div class="split-copy reveal">
           <h2>Who makes it.</h2>
           <p>I make every pair of earrings, every hair clip and every bauble myself, here in Benalla. Sunflowers, cowboy boots, crescent moons and gingerbread people all end up on the same stand, one pair to a box. If you'd like something made just for you, I'm happy to hear the idea.</p>
           <a class="btn btn-secondary" href="./maker.html">About me</a>
         </div>
-        <div class="split-media">
-          <img class="badge-home" src="./images/logos/badge-transparent.png" alt="Blissful Hand Made badge: a Highland cow in a cowboy hat with sunflowers, boots, a windmill and a timber sign." width="1200" height="1200" loading="lazy">
+        <div class="split-media reveal">
+          <div class="badge-frame">
+            <div class="media-blob" aria-hidden="true"></div>
+            <img class="badge-home" src="./images/logos/badge-transparent.png" alt="Blissful Hand Made badge: a Highland cow in a cowboy hat with sunflowers, boots, a windmill and a timber sign." width="1200" height="1200" loading="lazy">
+          </div>
         </div>
       </div>
     </section>
 
-    <section class="band band-pale close" data-home-close>
-      <div class="wrap close-inner">
+    <section class="band band-cream close" data-home-close>
+      <div class="wrap close-inner reveal">
         <h2 data-close-heading>Seen something you like?</h2>
         <p data-close-line>Message me about a piece from the collection, or a custom idea, and I'll get back to you.</p>
+        <a class="close-phone" href="tel:+61483180019">0483 180 019</a>
         <div class="close-actions" data-home-actions>
           <a class="btn btn-primary" href="./contact.html">Enquire</a>
         </div>
