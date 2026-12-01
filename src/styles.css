@@ -1,15 +1,18 @@
 :root {
   --deep: #2c1810;
-  --sky: #9cc1d6;
-  --pale: #d5e1ea;
+  --wood: #4a3020;
+  --sky: #8ebfda;
+  --pale: #d7ebf5;
   --white: #ffffff;
-  --sun: #f4a618;
+  --sun: #f0b429;
   --muted: #5a4636;
   --shelf-light: rgba(255, 255, 255, 0.9);
   --shelf-dark: rgba(44, 24, 16, 0.14);
   --radius: 6px;
   --pad: clamp(3rem, 8vw, 7rem);
-  --font: "Hepta Slab", Rockwell, "Roboto Slab", Georgia, serif;
+  --script: "Kaushan Script", cursive;
+  --serif: "Lora", Georgia, serif;
+  --font: var(--serif);
   --t-h1: clamp(2.05rem, 3.6vw, 3.25rem);
   --t-h2: clamp(1.65rem, 2.6vw, 2.35rem);
   --t-h3: clamp(1.15rem, 1.6vw, 1.4rem);
@@ -65,24 +68,37 @@ p {
 
 h1,
 h2,
-h3 {
-  font-weight: 800;
-  letter-spacing: -0.02em;
+.wordmark {
+  font-family: var(--script);
+  font-weight: 400;
+  letter-spacing: 0;
 }
 
 h1 {
-  font-size: var(--t-h1);
-  line-height: 1.05;
+  font-size: clamp(1.9rem, 3.1vw, 2.75rem);
+  line-height: 1.28;
 }
 
 h2 {
-  font-size: var(--t-h2);
-  line-height: 1.1;
+  font-size: clamp(1.55rem, 2.4vw, 2.15rem);
+  line-height: 1.3;
+}
+
+h3,
+.btn,
+.nav a,
+label,
+.tier-label a,
+figcaption,
+.price-line p {
+  font-family: var(--serif);
 }
 
 h3 {
   font-size: var(--t-h3);
-  line-height: 1.2;
+  font-weight: 600;
+  line-height: 1.3;
+  letter-spacing: 0;
 }
 
 p + p {
@@ -126,7 +142,7 @@ textarea {
   color: var(--white);
   padding: 0.6rem 1rem;
   border-radius: var(--radius);
-  font-weight: 800;
+  font-weight: 600;
   text-decoration: none;
 }
 
@@ -171,7 +187,7 @@ textarea {
 }
 
 .band-deep {
-  background: var(--deep);
+  background: var(--wood);
   color: var(--white);
 }
 
@@ -238,10 +254,10 @@ textarea {
 }
 
 .wordmark {
-  font-weight: 800;
-  font-size: 1.15rem;
-  letter-spacing: -0.02em;
-  line-height: 1.1;
+  font-weight: 400;
+  font-size: clamp(1.2rem, 1.6vw, 1.6rem);
+  letter-spacing: 0;
+  line-height: 1;
   white-space: nowrap;
 }
 
@@ -293,7 +309,7 @@ textarea {
   gap: 0.4rem;
   min-height: 44px;
   text-decoration: none;
-  font-weight: 800;
+  font-weight: 600;
   white-space: nowrap;
 }
 
@@ -362,7 +378,7 @@ textarea {
   padding: 14px 22px;
   border-radius: var(--radius);
   border: 1.5px solid transparent;
-  font-weight: 800;
+  font-weight: 600;
   font-size: 1rem;
   line-height: 1.2;
   text-decoration: none;
@@ -373,8 +389,9 @@ textarea {
 }
 
 .btn-primary {
-  background: var(--deep);
-  color: var(--white);
+  background: var(--sun);
+  color: var(--deep);
+  font-weight: 600;
 }
 
 .btn-secondary {
@@ -384,9 +401,8 @@ textarea {
 }
 
 .band-deep .btn-primary,
-.page-deep .hero .btn-primary,
-.page-deep .site-header:not(.is-scrolled):not(.is-open) .header-enquire {
-  background: var(--white);
+.page-deep .hero .btn-primary {
+  background: var(--sun);
   color: var(--deep);
 }
 
@@ -412,10 +428,10 @@ textarea {
     box-shadow: 0 3px 0 rgba(44, 24, 16, 0.12);
   }
 
+  .btn-primary:hover,
   .band-deep .btn-primary:hover,
-  .page-deep .hero .btn-primary:hover,
-  .page-deep .site-header:not(.is-scrolled):not(.is-open) .header-enquire:hover {
-    background: var(--sun);
+  .page-deep .hero .btn-primary:hover {
+    background: #e09a12;
     color: var(--deep);
   }
 
@@ -450,7 +466,7 @@ textarea {
 
 .hero-photo {
   overflow: hidden;
-  background: var(--deep);
+  background: var(--wood);
   color: var(--white);
 }
 
@@ -495,7 +511,7 @@ textarea {
 
 .hero-photo .hero-copy a:not(.btn) {
   color: var(--white);
-  font-weight: 800;
+  font-weight: 600;
   text-underline-offset: 0.18em;
 }
 
@@ -709,7 +725,7 @@ textarea {
 .tier-label a {
   display: inline-block;
   margin-top: 0.45rem;
-  font-weight: 800;
+  font-weight: 600;
   text-underline-offset: 0.2em;
 }
 
@@ -748,7 +764,7 @@ textarea {
 
 .price-line p {
   font-size: var(--t-big);
-  font-weight: 800;
+  font-weight: 600;
   line-height: 1.1;
   letter-spacing: -0.02em;
   max-width: 16ch;
@@ -758,7 +774,7 @@ textarea {
 .price-line a {
   display: inline-block;
   margin-top: 1.35rem;
-  font-weight: 800;
+  font-weight: 600;
   text-underline-offset: 0.18em;
 }
 
@@ -848,7 +864,7 @@ textarea {
 .close-phone {
   margin-top: 0.85rem;
   font-size: 1.15rem;
-  font-weight: 800;
+  font-weight: 600;
   line-height: 1.3;
 }
 
@@ -926,7 +942,7 @@ textarea {
 
 .place-town {
   font-size: var(--t-big);
-  font-weight: 800;
+  font-weight: 600;
   line-height: 1.05;
   letter-spacing: -0.02em;
 }
@@ -942,7 +958,7 @@ textarea {
 }
 
 .next-kicker {
-  font-weight: 800;
+  font-weight: 600;
   font-size: var(--t-h3);
   letter-spacing: -0.02em;
   line-height: 1.2;
@@ -950,7 +966,7 @@ textarea {
 
 .next-name {
   font-size: var(--t-h2);
-  font-weight: 800;
+  font-weight: 600;
   letter-spacing: -0.02em;
   line-height: 1.1;
 }
@@ -963,7 +979,7 @@ textarea {
 
 .contact-phone {
   font-size: 1.2rem;
-  font-weight: 800;
+  font-weight: 600;
   line-height: 1.3;
 }
 
@@ -971,7 +987,7 @@ textarea {
   display: flex;
   align-items: center;
   gap: 0.55rem;
-  font-weight: 800;
+  font-weight: 600;
   overflow-wrap: anywhere;
 }
 
@@ -1056,9 +1072,10 @@ textarea {
 .bauble-text {
   position: relative;
   z-index: 1;
-  font-weight: 800;
-  letter-spacing: -0.04em;
-  line-height: 1.05;
+  font-family: var(--script);
+  font-weight: 400;
+  letter-spacing: 0;
+  line-height: 1.15;
   font-size: var(--t-name);
   max-width: 9ch;
   overflow-wrap: anywhere;
@@ -1066,18 +1083,20 @@ textarea {
 
 .order-steps {
   list-style: none;
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 1.25rem;
-  margin: 1.75rem 0 0;
-  padding: 0 0 1rem;
-  border-bottom: 2px solid var(--shelf-light);
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  max-width: 38rem;
+  margin: 1.5rem 0 0;
+  padding: 0;
+  border: 0;
 }
 
 .order-steps li {
   margin: 0;
-  padding: 0;
-  font-size: 1.05rem;
+  padding: 0.95rem 0 1rem;
+  border-bottom: 2px solid var(--shelf-light);
+  font-size: 1.125rem;
   line-height: 1.45;
 }
 
@@ -1099,7 +1118,7 @@ textarea {
 }
 
 label {
-  font-weight: 800;
+  font-weight: 600;
   font-size: 1rem;
   line-height: 1.4;
   margin-bottom: 0.4rem;
@@ -1138,7 +1157,7 @@ textarea[aria-invalid="true"] {
 }
 
 .field-error {
-  font-weight: 800;
+  font-weight: 600;
 }
 
 .hp {
@@ -1160,7 +1179,7 @@ textarea[aria-invalid="true"] {
 }
 
 .rather a {
-  font-weight: 800;
+  font-weight: 600;
 }
 
 .form-success,
@@ -1182,7 +1201,7 @@ textarea[aria-invalid="true"] {
 .form-success p,
 .form-error p {
   font-size: var(--t-h3);
-  font-weight: 800;
+  font-weight: 600;
   line-height: 1.25;
   letter-spacing: -0.02em;
 }
@@ -1217,7 +1236,7 @@ textarea[aria-invalid="true"] {
 }
 
 .date-when {
-  font-weight: 800;
+  font-weight: 600;
 }
 
 .follow-actions {
@@ -1260,7 +1279,7 @@ textarea[aria-invalid="true"] {
 }
 
 .privacy-wrap a {
-  font-weight: 800;
+  font-weight: 600;
 }
 
 .privacy-wrap .btn {
@@ -1281,16 +1300,16 @@ textarea[aria-invalid="true"] {
 
 .moved p {
   font-size: var(--t-h3);
-  font-weight: 800;
+  font-weight: 600;
   letter-spacing: -0.02em;
 }
 
 .moved a {
-  font-weight: 800;
+  font-weight: 600;
 }
 
 .site-footer {
-  background: var(--deep);
+  background: var(--wood);
   color: var(--white);
   padding-block: clamp(3rem, 7vw, 5rem) 2rem;
 }
@@ -1309,7 +1328,7 @@ textarea[aria-invalid="true"] {
 
 .footer-name {
   margin-top: 1rem;
-  font-weight: 800;
+  font-weight: 600;
   font-size: 1.15rem;
   letter-spacing: -0.02em;
   line-height: 1.3;
@@ -1327,7 +1346,7 @@ textarea[aria-invalid="true"] {
 
 .footer-phone,
 .footer-mail {
-  font-weight: 800;
+  font-weight: 600;
   text-decoration: none;
 }
 
@@ -1526,19 +1545,6 @@ textarea[aria-invalid="true"] {
   .ear-grid,
   .clip-shelf {
     grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-
-  .order-steps {
-    grid-template-columns: 1fr;
-    border-bottom: 0;
-    padding-bottom: 0;
-    gap: 0;
-  }
-
-  .order-steps li {
-    padding-bottom: 0.9rem;
-    margin-bottom: 0.9rem;
-    border-bottom: 2px solid var(--shelf-light);
   }
 
   .tier-boxes {
