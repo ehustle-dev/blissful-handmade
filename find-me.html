@@ -38,7 +38,7 @@
   }
   </script>
 </head>
-<body class="page-find" data-page="find">
+<body class="page-find page-deep" data-page="find">
   <a class="skip" href="#content">Skip to content</a>
   <header class="site-header">
     <a class="brand" href="./index.html" aria-label="Blissful Handmade home">
@@ -46,8 +46,8 @@
       <span class="wordmark">Blissful Handmade</span>
     </a>
     <a class="header-phone" href="tel:+61483180019">
-      <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><path d="M7 3.5h2.2l1.3 3.2-1.7 1.1a12.2 12.2 0 0 0 5.4 5.4l1.1-1.7 3.2 1.3V15A1.5 1.5 0 0 1 16.8 16.5 14.5 14.5 0 0 1 5.5 5 1.5 1.5 0 0 1 7 3.5z"/></svg>
-      <span>0483 180 019</span>
+      <span class="phone-full">0483 180 019</span>
+      <span class="phone-short">Call</span>
     </a>
     <a class="btn btn-primary header-enquire" href="./contact.html">Enquire</a>
     <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">
@@ -67,26 +67,25 @@
     </nav>
   </header>
   <main id="content">
-    <section class="hero band-white">
-      <div class="wrap hero-grid">
+    <section class="hero hero-photo">
+      <picture class="hero-bg">
+        <source srcset="./images/photos/clip-gingerbread-people.webp" type="image/webp">
+        <img src="./images/photos/clip-gingerbread-people.jpg" alt="Handmade hair clips with gingerbread people on navy ribbon." width="1200" height="1200" fetchpriority="high">
+      </picture>
+      <div class="wrap">
         <div class="hero-copy">
           <h1>Where to find me.</h1>
           <p class="lede">I'm based in Benalla, and whenever I've got a table booked, the date goes up right here.</p>
-        </div>
-        <div class="hero-visual">
-          <div class="box box--feature box--note" data-next-box>
-            <div data-next-filled hidden>
-              <p class="next-kicker">Next on the table</p>
-              <p class="next-name" data-next-name></p>
-              <p data-next-place></p>
-              <p data-next-when></p>
-            </div>
-            <div data-next-empty>
-              <p class="next-empty">Nothing booked just yet. Message me and we'll sort something out.</p>
-              <a class="btn btn-primary" href="tel:+61483180019">Call 0483 180 019</a>
-            </div>
+          <div data-next-filled hidden>
+            <p class="next-kicker">Next on the table</p>
+            <p class="next-name" data-next-name></p>
+            <p data-next-place></p>
+            <p data-next-when></p>
           </div>
-          <div class="shelf-run" aria-hidden="true"></div>
+          <p data-next-empty>Nothing booked just yet. Message me and we'll sort something out.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="./contact.html">Enquire</a>
+          </div>
         </div>
       </div>
     </section>
@@ -120,11 +119,10 @@
       </div>
     </section>
 
-    <section class="band band-pale close close--ruled">
+    <section class="band band-white close">
       <div class="wrap close-inner">
         <h2>Want something in the meantime?</h2>
         <p>Send me a message about any piece, and I'll get back to you.</p>
-        <p class="close-phone"><a href="tel:+61483180019">0483 180 019</a></p>
         <div class="close-actions">
           <a class="btn btn-primary" href="./contact.html">Enquire</a>
         </div>
